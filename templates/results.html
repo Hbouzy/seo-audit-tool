@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Audit Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>Results for {{ url }}</h1>
+    <ul>
+        <li><strong>Title Tag:</strong> {{ seo.title }}</li>
+        <li><strong>Meta Description:</strong> {{ seo.meta_description }}</li>
+        <li><strong>H1 Tags:</strong> {{ seo.h1 }}</li>
+        <li><strong>Word Count:</strong> {{ seo.word_count }}</li>
+        <li><strong>Images Missing Alt Text:</strong> {{ seo.image_alt_issues }}</li>
+    </ul>
+    <a href="/">Back</a>
+</body>
+</html>
