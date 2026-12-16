@@ -1,6 +1,6 @@
 # SEO Audit Tool
 
-A web application that audits any web page for on-page SEO health and produces a downloadable PDF report. Enter a URL and the tool fetches the page, analyses its SEO signals, calculates an overall score out of 100, extracts the page's top keywords, and — when the Google Lighthouse CLI is available — adds performance, accessibility and best-practices scores.
+A web application that audits any web page for on-page SEO health and produces a downloadable PDF report. Enter a URL and the tool fetches the page, analyses its SEO signals, calculates an overall score out of 100, extracts the page's top keywords, and and, when the Google Lighthouse CLI is available, adds performance, accessibility and best-practices scores.
 
 Built by **Hamza Bouzyane**.
 
@@ -8,25 +8,25 @@ Built by **Hamza Bouzyane**.
 
 **Try it:** https://seo-audit-tool-qxxg.onrender.com
 
-> Hosted on a free tier, so the first load after a quiet spell can take ~30–50 seconds while the service wakes up. Lighthouse scores are not available on the hosted demo (no Lighthouse CLI there) — run it locally to see those.
+> Hosted on a free tier, so the first load after a quiet spell can take ~30-50 seconds while the service wakes up. Lighthouse scores are not available on the hosted demo (no Lighthouse CLI there); run it locally to see those.
 
 ![SEO Audit Tool results](docs/screenshot.png)
 
 ## Features
 
-- **On-page SEO analysis** — title tag, meta description, H1 structure, body word count, image alt-text coverage and internal-link count, each with a status flag
-- **Overall SEO score (0–100)** — weighted scoring across six checks (see the rubric below)
-- **Keyword extraction** — top 10 keywords by frequency, with common stop words filtered out
-- **Lighthouse metrics (optional)** — performance, accessibility and best-practices scores via the Google Lighthouse CLI; the app degrades gracefully when Lighthouse is not installed
-- **PDF report export** — one-click downloadable report (score, analysis table, keywords, Lighthouse metrics) generated with ReportLab
-- **JSON API** — the audit endpoint returns structured JSON, so the analyser can be reused by other tools
+- **On-page SEO analysis**: title tag, meta description, H1 structure, body word count, image alt-text coverage and internal-link count, each with a status flag
+- **Overall SEO score (0-100)**: weighted scoring across six checks (see the rubric below)
+- **Keyword extraction**: top 10 keywords by frequency, with common stop words filtered out
+- **Lighthouse metrics (optional)**: performance, accessibility and best-practices scores via the Google Lighthouse CLI; the app degrades gracefully when Lighthouse is not installed
+- **PDF report export**: one-click downloadable report (score, analysis table, keywords, Lighthouse metrics) generated with ReportLab
+- **JSON API**: the audit endpoint returns structured JSON, so the analyser can be reused by other tools
 
 ## How the score is calculated
 
 | Check | Points | Full marks when |
 | --- | ---: | --- |
-| Title tag | 15 | Present and 30–60 characters |
-| Meta description | 15 | Present and 120–160 characters |
+| Title tag | 15 | Present and 30-60 characters |
+| Meta description | 15 | Present and 120-160 characters |
 | H1 tags | 15 | Exactly one H1 |
 | Body content | 15 | More than 300 words |
 | Image alt text | 20 | Every image has alt text (scaled by coverage) |
@@ -144,4 +144,4 @@ gunicorn app:app
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
