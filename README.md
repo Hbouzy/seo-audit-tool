@@ -4,6 +4,14 @@ A web application that audits any web page for on-page SEO health and produces a
 
 Built by **Hamza Bouzyane**.
 
+## Live demo
+
+**Try it:** https://seo-audit-tool-qxxg.onrender.com
+
+> Hosted on a free tier, so the first load after a quiet spell can take ~30–50 seconds while the service wakes up. Lighthouse scores are not available on the hosted demo (no Lighthouse CLI there) — run it locally to see those.
+
+![SEO Audit Tool results](docs/screenshot.png)
+
 ## Features
 
 - **On-page SEO analysis** — title tag, meta description, H1 structure, body word count, image alt-text coverage and internal-link count, each with a status flag
