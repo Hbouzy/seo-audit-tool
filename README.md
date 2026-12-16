@@ -117,7 +117,10 @@ seo-audit-tool/
 │   └── style.css           # Styling
 ├── tests/
 │   └── test_app.py         # pytest suite
+├── docs/
+│   └── screenshot.png      # Live demo screenshot used above
 ├── lighthouse-reports/     # Generated Lighthouse/report data (git-ignored)
+├── render.yaml             # Render deployment config (live demo)
 ├── requirements.txt
 ├── requirements-dev.txt
 ├── Procfile                # Gunicorn start command for deployment
